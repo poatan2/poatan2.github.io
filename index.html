@@ -17,15 +17,15 @@
       --text-sub: #5f6773;
       --accent: #18181b;              /* 주색(먹색) */
       --accent-soft: rgba(24, 24, 27, 0.06);
-      --point: #1e3a8a;               /* 포인트색(남색) */
-      --point-line: rgba(30, 58, 138, 0.22);         /* 박스 테두리 */
-      --point-line-strong: rgba(30, 58, 138, 0.45);  /* 마우스 올림 / 펼침 */
-      --point-wash: rgba(30, 58, 138, 0.03);         /* 마우스 올림 / 펼침 배경 */
+      --point: #1d4ed8;               /* 포인트색(파랑) */
+      --point-line: rgba(29, 78, 216, 0.22);         /* 박스 테두리 */
+      --point-line-strong: rgba(29, 78, 216, 0.45);  /* 마우스 올림 / 펼침 */
+      --point-wash: rgba(29, 78, 216, 0.03);         /* 마우스 올림 / 펼침 배경 */
       --radius: 14px;
       --side-w: 250px;
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 32px; }
+    html { font-size: 112.5%;  /* 전체 글씨 크기 (100% = 16px) */ scroll-behavior: smooth; scroll-padding-top: 32px; }
     body {
       font-family: "Pretendard", -apple-system, sans-serif;
       background: var(--bg); color: var(--text); line-height: 1.7;
@@ -49,7 +49,7 @@
 
     /* ---------- 전체 2단 레이아웃 ---------- */
     .layout {
-      max-width: 1120px; margin: 0 auto; padding: 0 32px;
+      max-width: 1200px; margin: 0 auto; padding: 0 32px;
       display: grid; grid-template-columns: var(--side-w) 1fr; gap: 56px;
     }
 
@@ -64,11 +64,11 @@
     /* ---------- 맨 위 헤더 ---------- */
     .page-header { border-bottom: 1px solid var(--border); }
     .page-header-inner {
-      max-width: 1120px; margin: 0 auto; padding: 48px 32px 32px;
+      max-width: 1200px; margin: 0 auto; padding: 48px 32px 32px;
       display: flex; align-items: center; gap: 28px;
     }
     .name { font-size: 2.4rem; font-weight: 800; line-height: 1.2; }
-    .intro { margin-top: 12px; max-width: 760px; color: var(--text-sub); font-size: 1rem; line-height: 1.75; }
+    .intro { margin-top: 12px; max-width: 50rem; color: var(--text-sub); font-size: 1rem; line-height: 1.75; }
     .intro strong { color: var(--point); font-weight: 700; }
     .en-name { margin-left: 14px; font-size: 1.05rem; font-weight: 500; color: var(--text-sub); }
     .header-text { flex: 1; min-width: 0; }
@@ -155,7 +155,7 @@
     .pdf-open {
       padding: 8px 16px; border-radius: 6px; background: var(--point); color: #fff; font-weight: 600;
     }
-    .pdf-open:hover { background: #172554; text-decoration: none; }
+    .pdf-open:hover { background: #1e40af; text-decoration: none; }
     .pdf-open:focus-visible { outline: 2px solid var(--point); outline-offset: 2px; }
     .pdf-view { display: block; width: 100%; height: min(62vh, 620px); margin-top: 14px; border: 1px solid var(--border); border-radius: 8px; }
     .deck { height: auto; overflow: hidden; }
@@ -172,7 +172,7 @@
     dialog:has(.pdf-view) { width: min(1040px, calc(100vw - 32px)); }
     .card-text { display: block; padding: 16px 18px 18px; }
     .card-title { display: block; font-size: 1rem; font-weight: 700; line-height: 1.45; }
-    .project:first-child .card { flex-direction: row; }
+    .project:first-child .card { flex-direction: row; height: auto; }  /* 글자가 길면 카드도 같이 커지게 */
     .project:first-child .cover { flex: 0 0 56%; border-bottom: 0; border-right: 1px solid var(--border); }
     .project:first-child .card-text { align-self: center; padding: 20px 24px; }
     .project:first-child .card-title { font-size: 1.15rem; }
